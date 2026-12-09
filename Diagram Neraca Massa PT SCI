@@ -1,9 +1,141 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="wc149dopBmR-He7d4Rlh">
-    <mxGraphModel>
+    <mxGraphModel dx="607" dy="386" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-10" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bahan Pelarut&lt;div&gt;19,72 kg/jam&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-5" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-7" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proses Primering Bottom" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Cerobong&lt;/b&gt;&lt;div&gt;&lt;div&gt;1.040 mg MEK/m3&lt;/div&gt;&lt;div&gt;&lt;i&gt;atau&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;692,3 mg C/m3&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="produk/limbah" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-11" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;VOC&lt;/div&gt;&lt;div&gt;16,9&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;kg/jam&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Primering bottom" vertex="1">
+          <mxGeometry height="30" width="110" x="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-13" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bahan Pelarut&lt;div&gt;3,1 kg/jam&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-15" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-16" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proses Primering Upper" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Emisi Fugitif&lt;div&gt;(Tanpa Cerobong)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="700" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="produk/limbah" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-20" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;VOC&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;2,6 kg/jam&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Primering bottom" vertex="1">
+          <mxGeometry height="30" width="110" x="40" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Lepas ke Udara&lt;/b&gt;&lt;div&gt;137,6 mg C/m3&lt;/div&gt;&lt;div&gt;&lt;i&gt;atau&lt;/i&gt;&lt;/div&gt;&lt;div&gt;160 mg metilsikloheksana/m3&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="170" x="495" y="392.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-26" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-27" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bahan Pelarut&lt;div&gt;1,09 kg/jam&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-29" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-30" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proses&amp;nbsp;&lt;div&gt;Cementing&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Emisi Fugitif&lt;div&gt;(Tanpa Cerobong)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="produk/limbah" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-34" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;VOC&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;1,07 kg/jam&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Cementing" vertex="1">
+          <mxGeometry height="30" width="110" x="20" y="612.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Lepas ke Udara&lt;/b&gt;&lt;div&gt;22,24 mg C/m3&lt;/div&gt;&lt;div&gt;&lt;i&gt;atau&lt;/i&gt;&lt;/div&gt;&lt;div&gt;26,37 mg n-dekana/m3&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="170" x="485" y="642.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-38" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-39" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-47" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Bahan Pelarut&lt;div&gt;19,72 kg/jam&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-41" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-42" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-45" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proses Primering Bottom" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Cerobong&lt;/b&gt;&lt;div&gt;&lt;div&gt;1.040 mg MEK/m3&lt;/div&gt;&lt;div&gt;&lt;i&gt;atau&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;692,3 mg C/m3&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="produk/limbah" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-46" edge="1" parent="1" source="3wxsEvsuJHXpmXNXIqoo-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3wxsEvsuJHXpmXNXIqoo-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;VOC&lt;/div&gt;&lt;div&gt;16,9&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;kg/jam&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="3wxsEvsuJHXpmXNXIqoo-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Screen Printing" vertex="1">
+          <mxGeometry height="30" width="110" x="30" y="870" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
